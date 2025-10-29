@@ -1,0 +1,93 @@
+{
+  "name": "Ottawa",
+  "financialYear": "2024",
+  "source": "https://documents.ottawa.ca/sites/default/files/EN%20-%202024%20Annual%20Report.pdf",
+  "totalProvincialSpending": 5.539,
+  "totalProvincialSpendingFormatted": "$5.5B",
+  "totalEmployees": 17100,
+  "netDebt": null,
+  "totalDebt": null,
+  "debtInterest": null,
+  "population": 1097760,
+  "budgetBalance": 0.793554,
+  "budgetBalanceFormatted": "$793M",
+  "perCapitaSpending": 5046,
+  "propertyTaxPerCapita": null,
+  "propertyTaxRevenue": 2.2,
+  "propertyTaxRevenueFormatted": "$8008",
+  "ministries": [
+    {
+      "name": "Transit",
+      "slug": "transit",
+      "totalSpending": 0.802882,
+      "totalSpendingFormatted": "$802M",
+      "percentage": 16.92,
+      "percentageFormatted": "16.92%"
+    },
+    {
+      "name": "Social & family services",
+      "slug": "social-and-family-services",
+      "totalSpending": 0.719336,
+      "totalSpendingFormatted": "$719M",
+      "percentage": 15.16,
+      "percentageFormatted": "15.16%"
+    },
+    {
+      "name": "Protection to persons & property",
+      "slug": "protection-to-persons-and-property",
+      "totalSpending": 0.764178,
+      "totalSpendingFormatted": "$764M",
+      "percentage": 16.1,
+      "percentageFormatted": "16.10%"
+    },
+    {
+      "name": "Social housing",
+      "slug": "social-housing",
+      "totalSpending": 0.497553,
+      "totalSpendingFormatted": "$497M",
+      "percentage": 10.48,
+      "percentageFormatted": "10.48%"
+    },
+    {
+      "name": "Recreation & cultural services",
+      "slug": "recreation-and-cultural-services",
+      "totalSpending": 0.429924,
+      "totalSpendingFormatted": "$429M",
+      "percentage": 9.05,
+      "percentageFormatted": "9.05%"
+    },
+    {
+      "name": "Environmental services",
+      "slug": "environmental-services",
+      "totalSpending": 0.544812,
+      "totalSpendingFormatted": "$544M",
+      "percentage": 11.48,
+      "percentageFormatted": "11.48%"
+    },
+    {
+      "name": "General government",
+      "slug": "general-government",
+      "totalSpending": 0.119873,
+      "totalSpendingFormatted": "$119M",
+      "percentage": 2.53,
+      "percentageFormatted": "2.53%"
+    },
+    {
+      "name": "Health services",
+      "slug": "health-services",
+      "totalSpending": 0.240216,
+      "totalSpendingFormatted": "$240M",
+      "percentage": 5.06,
+      "percentageFormatted": "5.06%"
+    },
+    {
+      "name": "Planning & development",
+      "slug": "planning-and-development",
+      "totalSpending": 0.113107,
+      "totalSpendingFormatted": "$113M",
+      "percentage": 2.38,
+      "percentageFormatted": "2.38%"
+    }
+  ],
+  "generatedAt": "2025-10-25T22:57:13Z"
+}
