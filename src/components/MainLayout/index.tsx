@@ -145,6 +145,14 @@ export const MainLayout = ({ children }: { children: React.ReactNode }) => {
                         <Trans>Vancouver</Trans>
                       </Link>
                     </DropdownMenu.Item>
+                    <DropdownMenu.Item asChild>
+                      <Link
+                        href="/ottawa"
+                        className="px-3 py-2 text-sm hover:bg-gray-100 rounded cursor-pointer"
+                      >
+                        <Trans>Ottawa</Trans>
+                      </Link>
+                    </DropdownMenu.Item>
                   </DropdownMenu.Content>
                 </DropdownMenu.Portal>
               </DropdownMenu.Root>
